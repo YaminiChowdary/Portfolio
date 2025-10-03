@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.DS_Store
+
+# Build
+build/
+
+# Logs
+logs/
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+
+# Tailwind cache
+.tailwindcache
+
+# Mac
+.DS_Store
+
+# Dist
+dist/

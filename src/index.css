@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Accessibility: visible skip link when focused */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: auto;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+.skip-link:focus,
+.skip-link:active {
+	position: static;
+	width: auto;
+	height: auto;
+	left: 0;
+	top: 0;
+	margin: 8px;
+	padding: 8px 12px;
+	background: #111827; /* gray-900 */
+	color: #ffffff;
+	z-index: 50;
+	border-radius: 4px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Strong focus outline for keyboard users */
+:focus {
+	outline: 3px solid rgba(96,165,250,0.9); /* sky-400 semi-opaque */
+	outline-offset: 2px;
+}
+
+/* Project card keyboard styles */
+.project-card:focus {
+	transform: translateY(-4px);
+}
